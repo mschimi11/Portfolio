@@ -1,0 +1,22 @@
+/* === BASE === */
+
+@use "variables" as *;
+
+* {
+  //debug border: 1px solid #959595;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 5px;
+  background-color: $bg-dark1;
+  font-family: "Inter", sans-serif;
+  color: $text-light;
+}
+
+a {
+  color: $text-hyperlink;
+}

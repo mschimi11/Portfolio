@@ -1,1 +1,19 @@
-/* ===== STYLESHEET ===== *//*# sourceMappingURL=style.css.map */
+/* ===== STYLESHEET ===== */
+/* === BASE === */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 5px;
+  background-color: #272c3f;
+  font-family: "Inter", sans-serif;
+  color: #f2f5f8;
+}
+
+a {
+  color: #6198ff;
+}/*# sourceMappingURL=style.css.map */
